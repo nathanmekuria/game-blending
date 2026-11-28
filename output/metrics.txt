@@ -1,0 +1,21 @@
+S=solid E=empty H=hazard C=collectible P=special, novelty=unseen 3x3 patterns
+
+blend_mario_sonic                  S=0.33  E=0.66  H=0.00  C=0.00  P=0.00  novelty=0.04  style=mario:0.67,sonic:0.33
+sweep_mario_sonic_100              S=0.19  E=0.81  H=0.00  C=0.00  P=0.00  novelty=0.04  style=mario:1.00
+sweep_mario_sonic_75               S=0.20  E=0.80  H=0.00  C=0.00  P=0.00  novelty=0.03  style=mario:0.91,sonic:0.09
+sweep_mario_sonic_50               S=0.22  E=0.78  H=0.00  C=0.00  P=0.00  novelty=0.02  style=mario:0.86,sonic:0.14
+sweep_mario_sonic_25               S=0.28  E=0.72  H=0.00  C=0.00  P=0.00  novelty=0.01  style=sonic:1.00
+sweep_mario_sonic_0                S=0.25  E=0.75  H=0.00  C=0.00  P=0.00  novelty=0.01  style=sonic:1.00
+blend_mario_pacman                 S=0.28  E=0.60  H=0.00  C=0.12  P=0.00  novelty=0.25  style=mario:0.68,pacman:0.32
+sweep_mario_pacman_100             S=0.19  E=0.81  H=0.00  C=0.00  P=0.00  novelty=0.04  style=mario:1.00
+sweep_mario_pacman_75              S=0.20  E=0.79  H=0.00  C=0.00  P=0.00  novelty=0.07  style=mario:1.00,pacman:0.00
+sweep_mario_pacman_50              S=0.34  E=0.46  H=0.00  C=0.17  P=0.03  novelty=0.57  style=mario:0.77,pacman:0.23
+sweep_mario_pacman_25              S=0.56  E=0.09  H=0.01  C=0.33  P=0.01  novelty=0.42  style=mario:0.00,pacman:1.00
+sweep_mario_pacman_0               S=0.61  E=0.08  H=0.01  C=0.29  P=0.01  novelty=0.42  style=pacman:1.00
+blend_sonic_pacman                 S=0.57  E=0.36  H=0.00  C=0.07  P=0.00  novelty=0.62  style=pacman:0.36,sonic:0.64
+sweep_sonic_pacman_100             S=0.25  E=0.75  H=0.00  C=0.00  P=0.00  novelty=0.01  style=sonic:1.00
+sweep_sonic_pacman_75              S=0.35  E=0.65  H=0.00  C=0.00  P=0.00  novelty=0.06  style=pacman:0.00,sonic:1.00
+sweep_sonic_pacman_50              S=0.40  E=0.48  H=0.00  C=0.11  P=0.00  novelty=0.42  style=pacman:0.24,sonic:0.76
+sweep_sonic_pacman_25              S=0.58  E=0.15  H=0.01  C=0.25  P=0.01  novelty=0.45  style=pacman:0.91,sonic:0.09
+sweep_sonic_pacman_0               S=0.61  E=0.08  H=0.01  C=0.29  P=0.01  novelty=0.42  style=pacman:1.00
+blend_mario_sonic_pacman           S=0.29  E=0.60  H=0.00  C=0.10  P=0.00  novelty=0.23  style=mario:0.54,pacman:0.30,sonic:0.15
