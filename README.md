@@ -4,13 +4,14 @@ Blends **Super Mario Bros.**, **Sonic the Hedgehog** and **Pac-Man** levels.
 
 ## Method
 
-I made the input levels (`levels/`, as `.txt` and `.png`) by hand, picking the features I found most
-characteristic of each game: Mario's pipes, bricks and ? blocks, Sonic's palms and rings, and Pac-Man's maze,
-pellets and ghosts. Every tile is mapped to a shared language (Solid, Empty, Hazard, Collectible, Special),
-and one Markov chain per game learns to predict each tile from the tiles to its left, below and below-left.
-Blends mix the chains with smooth weight fields, or inset one game inside another, and each tile type is drawn
-by a chosen game, for example Mario sky over Sonic ground. I think the Sonic loop is cool, but a local chain
-cannot learn a shape that large, so it is inserted after sampling; broken Mario pipes are repaired the same way.
+I built the input levels in `levels/` (`.txt` and `.png`) by hand, keeping the features I liked most from
+each game: pipes, bricks and ? blocks from Mario, palm trees and rings from Sonic, and the maze, pellets and
+ghosts from Pac-Man. Each tile is mapped to a shared set of types (solid, empty, hazard, collectible, special),
+and a Markov chain trained on each game predicts every tile from its neighbours to the left, below and
+below-left. To blend games, their chains are mixed using smooth weight fields, or one game is placed inside
+another, and each tile type is drawn in a chosen game's style, such as Mario's sky over Sonic's ground. I think
+the Sonic loop is cool, but it is too large for a local chain to learn, so it is added after sampling, along
+with fixes for broken Mario pipes.
 
 ## Run with Docker
 
